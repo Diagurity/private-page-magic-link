@@ -2,11 +2,11 @@
 /**
  * Plugin Name:       Private Page Magic Link
  * Description:       Make a page that only one person can see, and send them a link that opens it. No passwords, no login screen. The link works for as long as you set (30 days by default).
- * Version:           0.1.0
+ * Version:           0.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Diagurity
- * Author URI:        https://diagurity.com/
+ * Author URI:        https://diagurity.com/wp-plugins/
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       private-page-magic-link
@@ -17,7 +17,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'PPML_VERSION', '0.1.0' );
+define( 'PPML_VERSION', '0.1.1' );
 define( 'PPML_FILE', __FILE__ );
 define( 'PPML_ROLE', 'ppml_client' );
 define( 'PPML_META_CLIENT', '_ppml_client' );

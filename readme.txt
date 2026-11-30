@@ -4,7 +4,7 @@ Tags: private page, magic link, passwordless, client portal, login link
 Requires at least: 6.0
 Tested up to: 6.9
 Requires PHP: 7.4
-Stable tag: 0.1.0
+Stable tag: 0.1.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -85,6 +85,9 @@ Private Page Magic Link, Copyright (C) 2026 Diagurity (https://diagurity.com/).
 Released under the GNU General Public License, version 2 or (at your option) any later version. See LICENSE.
 
 == Changelog ==
+
+= 0.1.1 =
+* The author name in the plugin list now links to https://diagurity.com/wp-plugins/.
 
 = 0.1.0 =
 * First version.
